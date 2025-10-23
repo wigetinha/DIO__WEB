@@ -1,0 +1,50 @@
+name: pokecard_dex
+description: Una aplicación de lista infinita de Pokémon TCG.
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  bloc_concurrency: ^0.2.5
+  equatable: ^2.0.5
+  dio: ^5.5.0
+  go_router: ^14.2.0
+  stream_transform: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^5.1.0
+  bloc_test: ^9.1.5
+  mocktail: ^1.0.3
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/icon/pokeball.png
+
+# Ícono de la app
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/pokeball.png
+  adaptive_icon_foreground: assets/icon/pokeball.png
+  # Reusar el color ya definido en colors.xml
+  adaptive_icon_background: "@color/ic_launcher_background"
+
+# Splash pantalla
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/icon/pokeball.png
+  android_12:
+    image: assets/icon/pokeball.png
+    icon_background_color: "#FFFFFF"

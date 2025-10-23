@@ -1,0 +1,7 @@
+{
+  "@@locale": "es",
+  "appTitle": "PokéCard Dex",
+  "counterAppBarTitle": "Contador",
+  "counterIncrementTooltip": "Incrementar",
+  "counterDecrementTooltip": "Disminuir"
+}
